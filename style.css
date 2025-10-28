@@ -1,0 +1,91 @@
+body {
+  background-color: rgb(255, 255, 255);
+  margin: 0;
+}
+
+.title-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-between;
+  display: flex;
+  background-color: rgb(226, 226, 226);
+  margin: 0;
+  padding: 11px;
+}
+
+.nav-items {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+
+.nav-items > li {
+  text-decoration: none;
+  list-style: none;
+}
+
+.nav-signup-button {
+  background-color: #4CAF4F;
+  color: white;
+  border-radius: 5px;
+  border: 0px;
+  padding: 10px 20px;
+}
+
+.nav-login-button {
+  background-color: transparent;
+  border: 0px;
+  padding: 10px 20px;
+}
+
+.LandingPageContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+  padding: 96px 104px;
+}
+
+.Register-Button {
+  background-color: #4CAF4F;
+  color: white;
+  padding: 14px 32px;
+  border-radius: 5px;
+  border: 0px;
+}
+
+.Title-page2 {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  padding: 32px;
+}
+
+.Title-page2 > h2 {
+  text-align: center;
+  margin: 8px;
+}
+
+.Title-page2 > p {
+  text-align: center;
+  margin: 8px;
+}
+
+.client-images-list {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 130px;
+}
+
+.Title-page2-main {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/*# sourceMappingURL=style.css.map */

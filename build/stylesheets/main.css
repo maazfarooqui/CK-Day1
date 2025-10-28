@@ -1,0 +1,32 @@
+body {
+  background-color: rgb(255, 255, 255);
+  margin: 0;
+}
+
+main {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+}
+
+.title-navbar {
+  display: flex;
+  background-color: rgb(219, 219, 219);
+  margin: 0;
+  padding: 0;
+}
+
+.nav-items > li {
+  text-decoration: none;
+  list-style: none;
+}
+
+.nav-signup-button {
+  background-color: rgb(0, 179, 0);
+  color: white;
+  border-radius: 5px;
+}
+
+.nav-login-button {
+  background-color: transparent;
+}
+
+/*# sourceMappingURL=main.css.map */
