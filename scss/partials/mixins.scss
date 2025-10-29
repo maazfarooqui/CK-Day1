@@ -3,3 +3,11 @@
     align-items: center;
     justify-content: center;
 }
+
+@mixin greenbutton{
+    background-color: $green-button-color;
+    border: 0px;
+    border-radius: 3px;
+    color: white;
+    padding: 10px;
+}

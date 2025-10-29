@@ -33,7 +33,7 @@ body{
 
 .nav-signup-button{
     background-color: $green-button-color;
-    color: white;
+    color: $secondary-bg-color;
     border-radius: 5px;
     border: 0px;
     padding: 10px 20px;
@@ -46,10 +46,12 @@ body{
 }
 
 
-.LandingPageContainer{
+.Hero{
     @include flex-center; 
-    gap: 100px;
+    justify-content: space-around;
+    gap: 50px;
     padding: 96px 104px;
+    background-color: $secondary-bg-color;
 }
 
 .Register-Button{
@@ -60,22 +62,19 @@ body{
     border: 0px;
 }
 
-.Title-page2{
+.Clients-title{
     display: grid;
     justify-content: center;
     align-items: center;
     padding: 32px;
 }
 
-.Title-page2>h2{
+.Clients-title>h2{
     text-align: center;
     margin: 8px;
 }
 
-.Title-page2>p{
-    text-align: center;
-    margin: 8px;
-}
+
 
 .client-images-list{
     list-style: none;
@@ -83,9 +82,97 @@ body{
     gap: 130px;
 }
 
-.Title-page2-main{
-    display: grid;
-    justify-content: center;
-    align-items: center;
+
+
+.communities{
+    @include flex-center;
+    flex-direction: column;
     text-align: center;
+    margin-top: 40px
 }
+
+.community-types{
+    @include flex-center;
+    margin: 30px;
+    gap: 80px;
+    
+}
+
+.community{
+
+   
+    height: 300px;
+    width: 300px;
+    padding: 40px;
+    margin: 20px;
+   
+
+}
+
+.Pixelgrade{
+    @include flex-center;
+    gap: 200px;
+}
+
+.Pixel-title{
+    height: 300px;
+    width: 650px;
+}
+
+.LearnMore{
+    @include greenbutton
+}
+
+.numbers{
+    @include flex-center;
+    gap: 50px;
+    background-color: $secondary-bg-color;
+    margin: 50px 0px;
+  
+    
+}
+
+.numbers-container{
+    width: 300px;
+    height: auto;
+    margin: 5px;
+
+     h3{
+        margin: 0px;
+    }
+
+    p{
+        margin: 0px;
+    }
+}
+
+
+
+.num-graphics{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 2rem 5rem;
+    margin: 10px 40px;
+    
+    
+}
+
+.design{
+    @include flex-center;
+
+}
+
+.design-title{
+    width: 800px;
+}
+
+.customers{
+    @include flex-center;
+}
+
+.customers-logo{
+    @include flex-center;
+    gap: 30px;
+}
+
